@@ -1,0 +1,20 @@
+{
+  "name": "copilot_token_tracker",
+  "package": "copilot-token-tracker",
+  "version": "1.0.0",
+  "title": "مكتبة copilot_token_tracker — مكتبة tokentracker للغة APL للغة APL",
+  "description": "مكتبة tokentracker للغة APL. كلمات عربية للغة APL تلف حزمة tokentracker.",
+  "entry": "copilot_token_tracker_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "copilot-token-tracker"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "copilot_token_tracker"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-copilot_token_tracker"
+}
