@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة copilot_token_tracker للغة APL
 
 مكتبة tokentracker للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tokentracker`.
